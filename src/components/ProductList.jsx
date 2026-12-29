@@ -28,8 +28,13 @@ function ProductList() {
 
   return (
     <section className="product-list">
+      <h2>Our Products</h2>
+
       {products.map((product) => (
-        <ProductCard key={product.id} product={product} />
+        <ProductCard
+          key={product.id}
+          product={product}
+        />
       ))}
     </section>
   );
