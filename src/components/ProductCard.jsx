@@ -1,8 +1,10 @@
-
 function ProductCard({ product }) {
   return (
     <div className="product-card">
-      <img src={product.image} alt={product.name} />
+      <img
+        src={product.image}
+        alt={product.name}
+      />
 
       <h3>{product.name}</h3>
 
@@ -10,7 +12,9 @@ function ProductCard({ product }) {
 
       <span>{product.price} DH</span>
 
-      <button>View Details</button>
+      <button type="button">
+        View Details
+      </button>
     </div>
   );
 }
